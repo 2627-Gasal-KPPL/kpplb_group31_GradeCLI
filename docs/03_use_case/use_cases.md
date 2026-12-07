@@ -1,5 +1,7 @@
 # Use Case: GradeCLI
 
+![Diagram use case](use_case_diagram.png)
+
 ## UC1: Tambah Mata Kuliah
 - **Aktor:** Pengguna
 - **Kebutuhan:** R1, R6
