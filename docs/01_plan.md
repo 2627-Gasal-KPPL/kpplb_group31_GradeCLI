@@ -17,9 +17,9 @@ Kami memilih metode Waterfall karena aplikasi ini berukuran kecil (6 kebutuhan y
 ## Jadwal Pengerjaan
 | Hari | Tahap | Luaran |
 |------|-------|--------|
-| 1–2 | Rencana (Plan) | `docs/01_plan.md` dan penyiapan repositori |
-| 3–4 | Kebutuhan & Use Case | `docs/02_requirements.md`, `docs/03_use_case/use_cases.md`, `docs/03_use_case/use_case_diagram.png` |
-| 5–6 | Desain (Design) | `docs/04_design.md` |
-| 7–11 | Pengkodean (Code) | `src/grade_cli.py`, `README.md` |
-| 12–13 | Pengujian & Perbaikan | `docs/05_testing.md`, `tests/test_grade_cli.py`, perbaikan bug |
-| 14 | Pengumpulan & Slide | `docs/slides.pdf`, peninjauan daftar periksa akhir |
+| 1-2 | Rencana (Plan) | `docs/01_plan.md` dan penyiapan repositori |
+| 3-4 | Kebutuhan & Use Case | `docs/02_requirements.md`, `docs/03_use_case/use_cases.md`, `docs/03_use_case/use_case_diagram.png` |
+| 5-6 | Desain (Design) | `docs/04_design.md` |
+| 7-9 | Pengkodean (Code) | `src/grade_cli.py`, `README.md` |
+| 10-11 | Pengujian & Perbaikan | `docs/05_testing.md`, `tests/test_grade_cli.py`, perbaikan bug |
+| 12 | Pengumpulan & Slide | `docs/slides.pdf`, peninjauan daftar periksa akhir |
